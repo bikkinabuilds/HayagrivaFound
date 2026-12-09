@@ -397,7 +397,7 @@
     .footer-links a { color: rgba(255,255,255,.62); font-size: .82rem; text-decoration: none; transition: color .2s ease; }
     .footer-links a:hover { color: #f0c48b; }
     .footer-bottom { display: flex; align-items: center; justify-content: center; margin-top: 45px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.12); color: rgba(255,255,255,.55); font-size: .78rem; }
-    .footer-line { display: flex; align-items: center; justify-content: center; flex-wrap: nowrap; gap: 10px; margin: 0; white-space: nowrap; }
+    .footer-line { display: flex; align-items: center; justify-content: center; flex-wrap: nowrap; gap: 10px; margin: 0; white-space: nowrap; font-size: clamp(6.5px, calc((100vw - 64px) / 42), .78rem); }
     .footer-sep { color: #e8b02e; }
     .footer-line a { color: #e8b02e; font-weight: 700; text-decoration: none; }
     .footer-line a:hover { color: #f6d36a; }
@@ -472,7 +472,7 @@
       .contact-form-card { padding: 25px 21px; }
       .closing-cta { padding: 72px 0; }
       .footer-bottom { justify-content: center; }
-      .footer-line { gap: 7px; font-size: .64rem; }
+      .footer-line { gap: 6px; }
     }
     @media (max-width: 420px) {
       .brand-mark { width: 44px; height: 44px; }
