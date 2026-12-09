@@ -4,12 +4,45 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173b31">
-  <meta name="description" content="Hayagriva Foundation — using technology to expand access to knowledge and learning.">
-  <meta property="og:title" content="Hayagriva Foundation | Knowledge should be within reach">
-  <meta property="og:description" content="We believe every learner deserves the opportunity to ask, explore and understand.">
-  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Hayagriva Foundation uses technology to expand access to knowledge and learning, so every learner can ask, explore and understand.">
+  <meta name="author" content="Hayagriva Foundation">
+  <meta name="robots" content="index, follow">
+  <meta name="application-name" content="Hayagriva Foundation">
   <title>Hayagriva Foundation — Knowledge should be within reach</title>
-  <link rel="icon" href="favicon.png" type="image/png">
+
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <meta property="og:site_name" content="Hayagriva Foundation">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hayagriva Foundation — Knowledge should be within reach">
+  <meta property="og:description" content="Using technology to expand access to knowledge and learning. Every learner deserves the opportunity to ask, explore and understand.">
+  <meta property="og:image" content="og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hayagriva Foundation — Knowledge should be within reach">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hayagriva Foundation — Knowledge should be within reach">
+  <meta name="twitter:description" content="Using technology to expand access to knowledge and learning. Every learner deserves the opportunity to ask, explore and understand.">
+  <meta name="twitter:image" content="og-image.png">
+  <meta name="twitter:image:alt" content="Hayagriva Foundation — Knowledge should be within reach">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Hayagriva Foundation",
+      "slogan": "Knowledge should be within reach",
+      "description": "Hayagriva Foundation uses technology to expand access to knowledge and learning, so every learner can ask, explore and understand.",
+      "logo": "hayagriva-logo.png",
+      "image": "og-image.png"
+    }
+  </script>
 
   <!-- Bootstrap 5.3.9: pinned version + Subresource Integrity for predictable production delivery. -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -363,9 +396,11 @@
     .footer-links { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
     .footer-links a { color: rgba(255,255,255,.62); font-size: .82rem; text-decoration: none; transition: color .2s ease; }
     .footer-links a:hover { color: #f0c48b; }
-    .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-top: 45px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.12); color: rgba(255,255,255,.42); font-size: .7rem; }
-    .footer-bottom a { color: rgba(255,255,255,.55); text-decoration: none; }
-    .footer-bottom a:hover { color: #f0c48b; }
+    .footer-bottom { display: flex; align-items: center; justify-content: center; margin-top: 45px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.12); color: rgba(255,255,255,.55); font-size: .78rem; }
+    .footer-line { display: flex; align-items: center; justify-content: center; flex-wrap: nowrap; gap: 10px; margin: 0; white-space: nowrap; }
+    .footer-sep { color: #e8b02e; }
+    .footer-line a { color: #e8b02e; font-weight: 700; text-decoration: none; }
+    .footer-line a:hover { color: #f6d36a; }
     .back-to-top {
       position: fixed; z-index: 900; right: 22px; bottom: 22px; width: 45px; height: 45px;
       display: grid; place-items: center; border: 1px solid rgba(255,255,255,.15); border-radius: 50%;
@@ -436,7 +471,8 @@
       .story-image { height: 220px; }
       .contact-form-card { padding: 25px 21px; }
       .closing-cta { padding: 72px 0; }
-      .footer-bottom { align-items: flex-start; flex-direction: column; gap: 9px; }
+      .footer-bottom { justify-content: center; }
+      .footer-line { gap: 7px; font-size: .64rem; }
     }
     @media (max-width: 420px) {
       .brand-mark { width: 44px; height: 44px; }
@@ -935,8 +971,11 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span id="currentYear"></span> Hayagriva Foundation. All rights reserved.</span>
-        <span><a href="#contact">Privacy policy</a> <span class="mx-2">·</span> <a href="#contact">Terms of use</a> <span class="mx-2">·</span> Designed for learning.</span>
+        <p class="footer-line">
+          <span>© <span id="currentYear"></span> Hayagriva Foundation. All rights reserved.</span>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <span>Designed and Developed by <a href="https://rambuilds.in/freelance" target="_blank" rel="noopener noreferrer">RamBikkina</a></span>
+        </p>
       </div>
     </div>
   </footer>
